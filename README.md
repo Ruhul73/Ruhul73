@@ -78,29 +78,29 @@ I am the founder of **[Pytensa](https://pytensa.vercel.app/)**, where I help gro
 
 ## 📂 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/Ruhul73/AWS-AI-ML-MLOps-Platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=AWS-AI-ML-MLOps-Platform&theme=tokyonight&hide_border=true" alt="AWS AI ML MLOps Platform" /></a>
-  <a href="https://github.com/Ruhul73/Multiple-Client-chat-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=Multiple-Client-chat-&theme=tokyonight&hide_border=true" alt="Multiple Client Chat" /></a>
-</p>
+### ☁️ [AWS AI/ML MLOps Platform](https://github.com/Ruhul73/AWS-AI-ML-MLOps-Platform)
+AWS AI/ML MLOps platform in Python with Terraform, model training pipelines and Bedrock RAG projects.
+`Python` `AWS` `MLOps` `Terraform` `Bedrock` `RAG`
 
-<p align="center">
-  <a href="https://github.com/Ruhul73/AI-services-or-orchestrator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=AI-services-or-orchestrator&theme=tokyonight&hide_border=true" alt="AI Service Orchestrator" /></a>
-  <a href="https://github.com/Ruhul73/Heart-disease-pred"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=Heart-disease-pred&theme=tokyonight&hide_border=true" alt="Heart Disease Prediction" /></a>
-</p>
+### 💬 [Multiple Client Chat](https://github.com/Ruhul73/Multiple-Client-chat-)
+Real-time multiple client chat room built with TypeScript, with backend and frontend.
+`TypeScript` `Real-Time Chat` `WebSockets`
 
-<p align="center">
-  <a href="https://github.com/Ruhul73/Big-Mart-Sales-Dashboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=Big-Mart-Sales-Dashboard&theme=tokyonight&hide_border=true" alt="Big Mart Sales Dashboard" /></a>
-  <a href="https://github.com/Ruhul73/voice-clone"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ruhul73&repo=voice-clone&theme=tokyonight&hide_border=true" alt="Voice Clone" /></a>
-</p>
+### 🤖 [AI Service Orchestrator](https://github.com/Ruhul73/AI-services-or-orchestrator)
+AI service orchestrator in Python that routes one request to the right AI service and returns one clear structured response.
+`Python` `Artificial Intelligence` `AI Agents` `API` `Automation`
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [AWS AI/ML MLOps Platform](https://github.com/Ruhul73/AWS-AI-ML-MLOps-Platform) | MLOps platform with Terraform, training pipelines and Bedrock RAG | Python, AWS, Terraform |
-| [Multiple Client Chat](https://github.com/Ruhul73/Multiple-Client-chat-) | Real-time multiple client chat room | TypeScript |
-| [AI Service Orchestrator](https://github.com/Ruhul73/AI-services-or-orchestrator) | Routes one request to the right AI service, one clear response | Python, APIs, automation |
-| [Heart Disease Prediction](https://github.com/Ruhul73/Heart-disease-pred) | Heart disease risk prediction with Docker, CLI and GUI | Python, scikit-learn |
-| [Big Mart Sales Dashboard](https://github.com/Ruhul73/Big-Mart-Sales-Dashboard) | Retail sales analytics for business decisions | Python, Pandas, visualisation |
-| [Voice Clone](https://github.com/Ruhul73/voice-clone) | AI voice cloning web app | Python, Flask |
+### ❤️ [Heart Disease Prediction](https://github.com/Ruhul73/Heart-disease-pred)
+Heart disease risk prediction with machine learning in Python and scikit-learn, with Docker, CLI and GUI.
+`Python` `Machine Learning` `Healthcare AI` `scikit-learn` `Docker`
+
+### 📊 [Big Mart Sales Dashboard](https://github.com/Ruhul73/Big-Mart-Sales-Dashboard)
+Retail sales analytics dashboard in Python analysing Big Mart sales patterns, product performance and business insights.
+`Python` `Data Analysis` `Pandas` `Dashboard` `Retail Analytics`
+
+### 🎙️ [Voice Clone](https://github.com/Ruhul73/voice-clone)
+AI voice cloning web app built with Python and Flask.
+`Python` `Flask` `AI Voice` `Text-to-Speech`
 
 ---
 
