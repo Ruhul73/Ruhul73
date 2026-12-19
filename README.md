@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ruhul73.github.io/"><img src="https://img.shields.io/badge/Portfolio-ruhul73.github.io-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio — ruhul73.github.io" /></a>
   <a href="https://www.linkedin.com/in/ruh-ul-hasnain"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://pytensa.vercel.app/"><img src="https://img.shields.io/badge/Pytensa-Website-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Pytensa website" /></a>
   <a href="mailto:ruhulhasnain72@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -27,6 +28,7 @@ I am the founder of **[Pytensa](https://pytensa.vercel.app/)**, where I help gro
 - 🌱 **Currently learning:** AWS Cloud, MLOps, Generative AI, LLM-based apps and AI agents
 - 👯 **Open to collaborate on:** Machine Learning, Computer Vision, Data Analysis and AI automation projects
 - 💬 **Ask me about:** Python, Machine Learning, Computer Vision, Dashboards, Automation
+- 🌐 **Portfolio:** [ruhul73.github.io](https://ruhul73.github.io/) — services, featured projects and experience
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/ruh-ul-hasnain) · [Pytensa](https://pytensa.vercel.app/) · ruhulhasnain72@gmail.com
 - ⚡ **Fun fact:** I love turning messy data into clear stories 📊
 
