@@ -57,8 +57,11 @@ I am the founder of **[Pytensa](https://pytensa.vercel.app/)**, where I help gro
 ### 💻 Languages, Data & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,tensorflow,opencv,flask,mysql,postgres,powerbi,tableau&perline=11" alt="Python, Pandas, NumPy, scikit-learn, TensorFlow, OpenCV, Flask, MySQL, PostgreSQL, Power BI, Tableau" />
+  <img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,tensorflow,opencv,flask,mysql,postgres&perline=9" alt="Python, Pandas, NumPy, scikit-learn, TensorFlow, OpenCV, Flask, MySQL, PostgreSQL" />
 </p>
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ### ☁️ Cloud, Automation & Deployment
 
